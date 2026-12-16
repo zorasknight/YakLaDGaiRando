@@ -264,4 +264,12 @@ Defeating Shishido
 Defeating the Pocket Circuit Owner rival race
 
 ## Credits
-Nick Kiley for the Randomizer Logo, Tack7800 for cleaning up the various maps for the tracker, Ret for allowing me to bundle the reARMP tool with my randomizer, Faris for the amazing Universal Tracker, and Jhrino for helping with Pattern scanning and potential scripting access. And a big thanks to the Archipelago Yakuza community for the support!
+Nick Kiley for the Mod Logo, 
+Tack7800 for cleaning up the various maps for the tracker, 
+Ret for allowing me to bundle the reARMP tool with my randomizer, 
+Faris for the amazing Universal Tracker, 
+Jhrino for helping with Pattern scanning and potential scripting access,
+Austin "Pantch" Wynn for the Cleaned up Logo, Locker Keys, and other icons,
+Kevin Parsons for the Bunchan AP items,
+Parker "Farbanti" Meredith for the original Bunchan AP World Logo,
+And a big thanks to the Archipelago Yakuza community for the support!
