@@ -131,7 +131,7 @@ Put the patch file into the existing AP_Patch folder within wherever you selecte
 
 Press the "Run Randomizer" button to generate a new gaiden_rando.zip, you will know its ready when the text changes to "Enjoy the rando!". 
 
-You should get an output file, zipped, with a name like: "Gaiden_Rando", this is your mod file, you can install this in your copy of "Shinryu Mod Manager" like any other mod. I recomend going into your mod folder and deleting existing copies for now to ensure stability!
+You should get an output file, zipped, with a name like: "Gaiden_Rando", this is your mod file, you can install this in your copy of "Shinryu Mod Manager" like any other mod. Please make sure to right click and delete any existing Randomizer mods before starting a new one!
 
 Start the game from the mod manager to begin the game going forward.
 
@@ -165,7 +165,7 @@ This mod should work on copies of the game purchased in other countries, however
 
 ### I was sent a Shop Key but the shop is still empty?
 
-Shop Keys are currently a consumable item that can be found within your inventory. They may be mixed in with your current items so make sure to scroll through! they won't be with key items, but rather with your other consumables. After using a key you will be booted out of your inventory and the relevant shop should have their items available for sale.
+Make sure your inventory is enabled and that you received the item! To trigger an inventory update, consuming an item, or picking up a random suitcase will refresh your inventory on a fresh game start.
 
 ### The shop still doesn't have it's items available?
 
@@ -181,7 +181,7 @@ You really gotta be careful of cheap knockoffs these days, I hear you can tell i
 
 ### How can I tell if the Randomizer worked?
 
-You can tell the rando is working by the first enemy tutorial saying "Show them your strength" immediately. Or by checking the abilities screen when the game allows you. (the game allows you to upgrade Kiryu's abilities after the first fight on the dock in the intro) You should see each ability dragged out and locked, rather than seeing 4 HP upgrades available. If all your stuff is locked, that's a good sign! Past that any items aquired by wire in Yokohama or the shop items in either love magic or the pawn shop should be different than vanilla. As a note, the Soccer Ball in the intro is NOT randomized.
+You can tell the rando is working from the title screen saying "The Man Who Randomized His Game", otherwise by checking the abilities screen when the game allows you. (the game allows you to upgrade Kiryu's abilities after the first fight on the dock in the intro) You should see each ability dragged out and locked, rather than seeing 4 HP upgrades available. If all your stuff is locked, that's a good sign! Past that any items aquired by wire in Yokohama or the shop items in either love magic or the pawn shop should be different than vanilla. As a note, the Soccer Ball in the intro is NOT randomized.
 
 ### An item disappeared before I could grab it!
 
@@ -210,53 +210,6 @@ Skills are separated and locked behind unique items in this run, collecting the 
 All gear have had their stats randomized betwen set values, and given a random ability with a new descripton.
 
 Most prices and costs are randomly assigned and generated on making a new seed.
-
-### Current Items in the pool for randomization:
-
-Sotenbori Ebisu Pawn shop  
-Pocket Circuit Parts from the Pocket Circuit part exchange  
-Sotenbori Coin Lockers  
-Akame Network point shop  
-Billiards point shop  
-Sotenbori Clothing Store  
-Sotenbori Shigano
-Sotenbori Hiratai
-Sotenbori Tsuruna (pharmacy)
-Sotenbori Kukuru
-Yokohama Shichiya Pawn shop  
-Yokohama Love Magic shop  
-Yokohama outdoor Shogi point shop  
-Yokohama Smile Wagon
-Yokohama Ichiban Senbei
-All Poppo marts in Yokohama and Sotenbori
-Sotenbori outdoor Shogi point shop  
-Golf point shop  
-Darts Rivals  
-Yokohama Gambling Hall point shop  
-Sotenbori Gambling Hall point shop  
-Colosseum Gambling Hall point shop  
-Colosseum Casino point shop
-Colosseum Boutique
-Colosseum VIP-Boutique
-Mizorogi shop within Akame's house  
-Akame Tasks
-Substories
-wire grab items in Yokohama  
-wire grab items in Sotenbori  
-wire grab items in the Coliseum  
-quest items and story fights  
-Skill Books  
-Pocket Circuit Parts from Pocket Circuit Rivals  
-Trap Items
-and many many more...  
-
-### Planned locations (NOT YET IN GAME):
-Coin Locker Keys (the actual coin lockers currently work!)
-Completion List
-Colosseum Fights
-restricting Akame Tasks based on item acquisition ie: battle pass, photo pass, item gift pass, rival fight 1-16 etc.
-Dungeon Keys
-Core agent abilities toggled off until found
 
 ### Goals:
 Collecting X golden balls out of Y
